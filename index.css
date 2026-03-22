@@ -1,0 +1,194 @@
+body {
+  font-family: 'Press Start 2P', cursive;
+}
+
+* {
+  font-family: 'Press Start 2P', cursive;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: lightsalmon;
+}
+
+body {
+  cursor: url("IMG_1956.PNG") 16 16, pointer;
+
+}
+
+h1 {
+  color: lightsalmon
+}
+
+
+nav a {
+  cursor: url("IMG_1956.PNG"), pointer;
+}
+
+nav a,
+nav a:active {
+  cursor: url("IMG_1956.PNG"), pointer;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #351f3f;
+}
+
+.user-control { 
+  display: flex;
+  align-items: center;
+}
+
+.bell {
+  width: 2rem;
+}
+
+.gifsel {
+  width: 4rem;
+}
+
+.search-box {
+  width: 120px;
+  padding: 5px 10px;
+  font-size: 10px;
+}
+
+.hero {
+  position: relative;      
+  height: 70vh;            
+  width: 100%; 
+  overflow: hidden;
+  background-color: #000; 
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  display: block; 
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+  z-index: 1;
+}
+
+.hero-content {
+  position: absolute;
+  bottom: 50px;
+  left: 40px;
+  z-index: 2;
+  color: lightsalmon;
+  max-width: 500px;
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden; }
+
+.hero-content h1 {
+    margin-bottom: 20px; 
+    line-height: 1;  
+}
+
+.hero-content p {
+    margin-bottom: 30px; 
+    font-size: 12px;     
+    line-height: 1;
+}
+
+.hero-content button {
+    margin-right: 1px;  
+    padding: 10px 20px; 
+    cursor: pointer;
+    background-color: lightsalmon;
+    border: 4px solid #000;
+    font-family: 'Press Start 2P', cursive; 
+    font-size: 10px;
+    color: #351f3f;
+}
+
+
+.hero-content {
+  cursor: url("IMG_1956.PNG"), pointer;
+}
+
+.hero-content button {
+  cursor: url("IMG_1956.PNG"), pointer;
+}
+
+.popular {
+  margin: 30px;
+}
+
+.popular h1 {
+  margin-bottom: 15px;
+}
+
+.popular {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+}
+
+.popular-movies {
+  position: relative;
+  width: 180px;
+  height: 250px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.popular-movies img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.popular-movies::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+}
+
+.movie-info {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  z-index: 2;
+  color: white;
+}
+
+.movie-info h2 {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.movie-info button {
+    margin-right: 1px;  
+    padding: 10px 20px; 
+    cursor: pointer;
+    background-color: lightsalmon;
+    border: 4px solid #000;
+    font-family: 'Press Start 2P', cursive; 
+    font-size: 10px;
+    color: #351f3f;
+}
